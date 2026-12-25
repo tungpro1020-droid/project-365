@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer orange flame -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M54,22 C54,22 72,39 72,56 C72,68 64,78 54,78 C44,78 36,68 36,56 C36,48 40,41 43,38 C43,43 46,47 46,47 C46,37 54,22 54,22 Z" />
+    <!-- Inner amber flame -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,44 C54,44 63,53 63,62 C63,68 59,73 54,73 C49,73 45,68 45,62 C45,57 49,50 54,44 Z" />
+</vector>
